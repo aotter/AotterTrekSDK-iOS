@@ -1,5 +1,21 @@
 # Changelog
 
+## 5.0.1 (101)
+
+### Added
+- `+[AotterTrekSDK notifyAdScrolled]` (`AotterTrekSDK.notifyAdScrolled()` in Swift): call it from `scrollViewDidScroll`
+  and Native Multimedia Ads with a parallax creative move with the page, in an `ATKMediaView`, in an `ATKBannerAdView`
+  and through the mediation adapters. It can be called from any thread.
+- `AotterTrekSDK.followsScrollingAutomatically`, experimental and off by default: when on, the SDK follows the scroll
+  views itself and the page needs no call. It observes them with key-value observing, which can conflict with libraries
+  that intercept the scroll views' methods, such as RxCocoa.
+- `ATKNativeAdData.adType` (`ATKNativeAdType`: `ATKNativeAdTypeNative`, `ATKNativeAdTypeNativeMultimedia`,
+  `ATKNativeAdTypeBanner`): the placement type the ad was served for, "NATIVE", "NATIVE_MULTIMEDIA" or "BANNER".
+
+### Fixed
+- An app that links the SDK without `-ObjC` (Swift Package Manager or a manual integration) no longer crashes when it
+  shows an ad.
+
 ## 5.0.0 (100)
 
 First release under the name **AotterTrekSDK**. The pod, the module, the umbrella header and the framework file all

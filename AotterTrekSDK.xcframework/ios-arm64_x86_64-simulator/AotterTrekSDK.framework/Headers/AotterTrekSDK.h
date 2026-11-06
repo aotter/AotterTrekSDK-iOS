@@ -76,6 +76,28 @@ typedef NS_ENUM(NSInteger, ATKLogLevel) {
 + (NSString *)sdkVersion;
 + (NSString *)sdkVersionCode;
 + (void)setLogLevel:(ATKLogLevel)level;
+/// Tells every Native Multimedia Ad shown in an ATKMediaView in a window that the page moved (parallax creatives),
+/// also in an ATKBannerAdView or through AdMob or MAX. The recommended way to move these creatives: call it from
+/// scrollViewDidScroll, or wherever your page moves the ad. An ad is told only when its position changed since it was
+/// last told (by this call, ATKNativeAdView's or ATKBannerAdView's notifyAdScrolled, or the automatic following below)
+/// or since its view was bound or entered a window. An HTML5 creative is told too but does nothing with it. A VAST
+/// video is not reached, and neither is an ad whose media view is not an ATKMediaView: call notifyAdScrolled on its
+/// ATKNativeAdView instead (an ad bound without an ATKNativeAdView needs an ATKMediaView to be reached). Any thread:
+/// off the main thread it returns at once and the work follows on the main thread.
++ (void)notifyAdScrolled;
+/// Experimental, NO by default; set it on the main thread, before loading ads. When YES, an ATKMediaView showing a
+/// Native Multimedia Ad other than a VAST video (an HTML5 creative too) observes the contentOffset of every
+/// UIScrollView above it (key-value observing) while it is in a window, and tells the ad when its position in the
+/// window changed, so pages that scroll that way need no notifyAdScrolled. Key-value observing changes the runtime
+/// class of those scroll views, so other code that changes the class of an object can fail on them: RxCocoa's
+/// sentMessage and methodInvoked report an error for such a scroll view unless they were set up on it first.
+/// A media view stops observing when its ad is unbound or destroyed or the view leaves the window; when its ad is
+/// released without being unbound or destroyed, it stops soon after, from the main queue. Turning the switch on or off
+/// reaches a media view already following an ad at the next +[AotterTrekSDK notifyAdScrolled] (not the views' own
+/// notifyAdScrolled), when the view moves to another window or superview, or when an ad is bound to it again; until
+/// then the view keeps what it observes, and those observations keep telling the ad. After moving a view that holds an
+/// ad under another scroll view within the same window, call +[AotterTrekSDK notifyAdScrolled] once.
+@property (class, nonatomic) BOOL followsScrollingAutomatically;
 
 @end
 

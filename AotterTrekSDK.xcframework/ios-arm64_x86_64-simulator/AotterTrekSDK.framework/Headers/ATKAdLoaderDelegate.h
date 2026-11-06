@@ -24,12 +24,12 @@ NS_ASSUME_NONNULL_BEGIN
 /// loadAdsRequest:count: — every request failed.
 - (void)adLoader:(ATKAdLoader *)adLoader didFailToReceiveAdsWithErrors:(NSArray<NSError *> *)errors NS_SWIFT_NAME(adLoader(_:didFailToReceiveAdsWithErrors:));
 
-/// The ad's media finished loading in the media view it is bound to: an image ad's picture is shown, or a SuprAd's
-/// creative reported itself ready (an HTML5 creative once its page has loaded, even if some of its resources did not).
-/// At most once per bind for an image ad and once per ad for a SuprAd; never for an image ad bound without a media view
-/// or without a picture to show, and nothing is reported when the media fails to load. When the listener closure,
-/// which fires first, destroys the ad, or unbinds or re-binds an image ad, the delegate is not told. Impressions never
-/// wait for it.
+/// The ad's media finished loading in the media view it is bound to: an image ad's picture is shown, or a Native
+/// Multimedia Ad's creative reported itself ready (an HTML5 creative once its page has loaded, even if some of its
+/// resources did not). At most once per bind for an image ad and once per ad for a Native Multimedia Ad; never for an
+/// image ad bound without a media view or without a picture to show, and nothing is reported when the media fails to
+/// load. When the listener closure, which fires first, destroys the ad, or unbinds or re-binds an image ad, the
+/// delegate is not told. Impressions never wait for it.
 - (void)adLoader:(ATKAdLoader *)adLoader didLoadMediaForAd:(ATKNativeAdData *)ad NS_SWIFT_NAME(adLoader(_:didLoadMediaFor:));
 - (void)adLoader:(ATKAdLoader *)adLoader didRecordImpressionForAd:(ATKNativeAdData *)ad NS_SWIFT_NAME(adLoader(_:didRecordImpressionFor:));
 - (void)adLoader:(ATKAdLoader *)adLoader didRecordClickForAd:(ATKNativeAdData *)ad NS_SWIFT_NAME(adLoader(_:didRecordClickFor:));

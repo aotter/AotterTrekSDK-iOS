@@ -2,9 +2,10 @@
 //  ATKMediaView.h
 //  AotterTrekSDK
 //
-//  The one media container for every ad type: image ads render into its imageView, SuprAd / banner creatives
-//  (web, HTML5, VAST) are hosted by the core inside this view. Size it yourself from
-//  ATKNativeAdData.mediaContentAspectRatio; it has no intrinsic content size.
+//  The one media container for every ad type: image ads render into its imageView, Native Multimedia Ad / banner
+//  creatives (web, HTML5, VAST) are hosted by the core inside this view. Size it yourself from
+//  ATKNativeAdData.mediaContentAspectRatio; it has no intrinsic content size. For creatives that move as the page
+//  scrolls (parallax), see +[AotterTrekSDK notifyAdScrolled].
 //
 
 #import <UIKit/UIKit.h>
@@ -25,7 +26,7 @@ NS_ASSUME_NONNULL_BEGIN
 @interface ATKMediaView : UIView
 
 @property (nonatomic, weak, nullable) id<ATKMediaViewDelegate> delegate;
-/// Shows the main image of an image ad (scaleAspectFit by default); hidden while a SuprAd is bound.
+/// Shows the main image of an image ad (scaleAspectFit by default); hidden while a Native Multimedia Ad is bound.
 @property (nonatomic, strong, readonly) UIImageView *imageView;
 
 @end

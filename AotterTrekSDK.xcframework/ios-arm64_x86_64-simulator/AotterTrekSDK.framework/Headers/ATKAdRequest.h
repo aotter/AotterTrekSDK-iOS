@@ -19,10 +19,10 @@ NS_ASSUME_NONNULL_BEGIN
 /// on the wire -- the three typed properties below cover those, so anything else here is ignored.
 @property (nonatomic, copy) NSDictionary *meta;
 
-/// Mediation adapters report their own version through these three; apps normally leave them nil.
+/// Mediation adapters report their own version through these two; apps normally leave them nil.
 @property (nonatomic, copy, nullable) NSString *mediationVersion;
 @property (nonatomic, copy, nullable) NSNumber *mediationVersionCode;
-/// Server-side override of the placement's ad type (mediation use only).
+
 @property (nonatomic, copy, nullable) NSString *forceAdType;
 
 - (instancetype)initWithCategory:(NSString *)category

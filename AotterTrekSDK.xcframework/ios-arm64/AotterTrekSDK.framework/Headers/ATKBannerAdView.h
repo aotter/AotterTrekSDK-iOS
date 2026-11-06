@@ -3,8 +3,9 @@
 //  AotterTrekSDK
 //
 //  Self-contained banner: set placeID, call loadRequest:, and the view fetches, sizes and renders the creative
-//  (SuprAd web / HTML5 / VAST, or an image ad). Size yourself from adSize / intrinsicContentSize or the
-//  willChangeAdSizeTo callback. Use it from the main thread: loading and reloading bind and tear down views.
+//  (web / HTML5 / VAST, or an image ad). Give it a width and a height in the proportions of adSize (reported by the
+//  willChangeAdSizeTo callback), set up as the README's banner section describes. Use it from the main thread: loading
+//  and reloading bind and tear down views.
 //
 
 #import <UIKit/UIKit.h>
@@ -54,7 +55,7 @@ typedef void (^ATKBannerAdDidAdImpressionCompletion)(void);
 @property (nonatomic, copy, nullable) IBInspectable NSString *placeID;
 @property (nonatomic, strong, nullable) ATKBannerAdListener *adListener;
 @property (nonatomic, weak, nullable) id<ATKBannerAdDelegate> delegate;
-/// Presenting view controller for SuprAd creatives (video, in-app browsing); falls back to the key window's top
+/// Presenting view controller for the banner's creatives (video, in-app browsing); falls back to the key window's top
 /// controller.
 @property (nonatomic, weak, nullable) UIViewController *rootViewController;
 /// Size of the loaded creative (CGSizeZero before the first load). Also reported as intrinsicContentSize.
@@ -67,7 +68,10 @@ typedef void (^ATKBannerAdDidAdImpressionCompletion)(void);
 - (void)loadRequest:(nullable ATKAdRequest *)request NS_SWIFT_NAME(load(_:));
 /// Excludes a view drawn over the banner from viewability measurement.
 - (void)addFriendlyObstruction:(UIView *)view;
-/// Tell a SuprAd creative that its container scrolled (parallax creatives).
+/// Tells the banner's creative that the banner scrolled (parallax creatives); an image ad, an HTML5 creative or a VAST
+/// video does nothing with it. Each call passes the current position on, whether or not the banner moved, also when
+/// +[AotterTrekSDK followsScrollingAutomatically] is on. Call it on the main thread, e.g. from scrollViewDidScroll;
+/// +[AotterTrekSDK notifyAdScrolled] tells every ad at once.
 - (void)notifyAdScrolled;
 /// Destroys the current ad; a load still in flight is discarded when it arrives.
 - (void)destroy;

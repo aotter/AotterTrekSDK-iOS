@@ -166,10 +166,10 @@
 #pragma mark Location Object
 /**
  @param locationId UUId of location
- @param title
- @param url
+ @param title name of the location, string
+ @param url url of the location, string
  @param categories array of categories, only string avaliable
- @param address
+ @param address address of the location, string
  @param lat 0 or less is left out
  @param lng 0 or less is left out
  @param meta additonal custom meta

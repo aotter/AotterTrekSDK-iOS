@@ -1,11 +1,11 @@
 # Release podspec of the AotterTrek iOS SDK (repo aotter/AotterTrekSDK-iOS).
 Pod::Spec.new do |s|
   s.name                  = 'AotterTrekSDK'
-  s.version               = '5.0.0'
-  s.summary               = 'AotterTrek iOS SDK: native, banner and SuprAd ads with OM SDK measurement.'
+  s.version               = '5.0.1'
+  s.summary               = 'AotterTrek iOS SDK: native ads, banners and Native Multimedia Ads with OM SDK measurement.'
   s.description           = <<-DESC
-    The AotterTrek iOS SDK renders AotterTrek native, banner and SuprAd creatives (image, HTML5, WebView and VAST
-    video) and measures them with the IAB Open Measurement SDK. The shipped module is pure Objective-C and imports
+    The AotterTrek iOS SDK renders AotterTrek native ads, banners and Native Multimedia Ads (image, HTML5, WebView and
+    VAST video) and measures them with the IAB Open Measurement SDK. The shipped module is pure Objective-C and imports
     from both Objective-C and Swift. Mediation adapters for Google Mobile Ads and AppLovin MAX live in the separate
     AotterTrekMediation pod.
   DESC
