@@ -1,7 +1,7 @@
 # Release podspec of the AotterTrek iOS SDK (repo aotter/AotterTrekSDK-iOS).
 Pod::Spec.new do |s|
   s.name                  = 'AotterTrekSDK'
-  s.version               = '5.0.1'
+  s.version               = '5.0.2'
   s.summary               = 'AotterTrek iOS SDK: native ads, banners and Native Multimedia Ads with OM SDK measurement.'
   s.description           = <<-DESC
     The AotterTrek iOS SDK renders AotterTrek native ads, banners and Native Multimedia Ads (image, HTML5, WebView and
@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
   DESC
   s.homepage              = 'https://github.com/aotter/AotterTrekSDK-iOS'
   s.license               = { :type => 'Commercial', :file => 'LICENSE' }
-  s.authors               = { 'Aotter' => 'sdk@aotter.net' }
+  s.authors               = { 'Aotter' => 'robert.hsueh@aotter.net' }
   s.source                = { :git => 'https://github.com/aotter/AotterTrekSDK-iOS.git', :tag => s.version.to_s }
   s.ios.deployment_target = '15.0'
   # Declared even though the shipped module is pure Objective-C: it makes CocoaPods treat the pod as Swift-bearing, so

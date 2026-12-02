@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.0.2 (102)
+
+### Changed
+- No change to the SDK's code. This version is released together with AotterTrekMediation 5.0.2, which requires
+  AotterTrekSDK 5.0.2 or later.
+- The support contact in the README, the license and the pod's metadata is corrected.
+
 ## 5.0.1 (101)
 
 ### Added

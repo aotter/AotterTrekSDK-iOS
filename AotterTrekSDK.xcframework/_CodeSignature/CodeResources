@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/AotterTrekSDK.framework/AotterTrekSDK</key>
 		<data>
-		VAJkuGcZCmu5jHYO66CQPxYgYj8=
+		LccbBxoNMsw8yHFalGxoiHq8X+I=
 		</data>
 		<key>ios-arm64/AotterTrekSDK.framework/Headers/ATKAdLoader.h</key>
 		<data>
@@ -90,7 +90,7 @@
 		</data>
 		<key>ios-arm64/AotterTrekSDK.framework/Info.plist</key>
 		<data>
-		fCsbyxFupMsvotk1QsLcEAp1RMk=
+		vDJg2hDhE6FPJXazFz/nsr2BWng=
 		</data>
 		<key>ios-arm64/AotterTrekSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AotterTrekSDK.framework/AotterTrekSDK</key>
 		<data>
-		tFjlKBjP7Nj/V66T6Vdgd1mcsKw=
+		xAOANSz2hMF9p9FDDOhx+993MK8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AotterTrekSDK.framework/Headers/ATKAdLoader.h</key>
 		<data>
@@ -186,7 +186,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AotterTrekSDK.framework/Info.plist</key>
 		<data>
-		FS0NnfEcLkKX9e/MMCgJjhQLffY=
+		2ot9NuE+QIOxu+bMuh+W2nvCWrg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AotterTrekSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -203,7 +203,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XcBgTbsAKoa6yQclusaGwZLWv4Fv2e+F5n/VmRdY9vY=
+			piuaA9jOTF4GgtkbQqHAViw6lDQSaCbwjgYONl0u4IM=
 			</data>
 		</dict>
 		<key>ios-arm64/AotterTrekSDK.framework/Headers/ATKAdLoader.h</key>
@@ -350,7 +350,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+k3kpdSiNdQUe85wbf6cfIyZRW8TfscUv3Ul21ybBJI=
+			ZVNANh42D/gFbq9BJ+Ev3gFn8Fs8FL2QeQ8qFtaLvF8=
 			</data>
 		</dict>
 		<key>ios-arm64/AotterTrekSDK.framework/Modules/module.modulemap</key>
@@ -371,7 +371,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xCmXQSrAxja2DgprEjFq2RMWmOBL26Ck58j48myx8O4=
+			dRWxl7iRNC0KMd1SX1jWUjGPaar67af7GNNy0QKiOls=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AotterTrekSDK.framework/Headers/ATKAdLoader.h</key>
@@ -518,7 +518,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rYJUH3j5u7lSqtLGJFjIK6NDjrrvFs3Aq8pkfn3DjBk=
+			OkbN+6CPc6ZbxVZpMcm206vBRVOy9uyQgBmzR/5GDp0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AotterTrekSDK.framework/Modules/module.modulemap</key>
